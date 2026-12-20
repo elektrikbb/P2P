@@ -4,9 +4,9 @@ After=network-online.target
 Wants=network-online.target
 
 [Service]
-User=hira2
-WorkingDirectory=/home/hira2/scripts/python/p2p
-ExecStart=/usr/bin/python3 /home/hira2/scripts/python/p2p/scraper_24_7.py
+User=root
+WorkingDirectory=/root/P2P
+ExecStart=/usr/bin/python3 /root/P2P/scraper_24_7.py
 Restart=always
 RestartSec=10
 
