@@ -1,0 +1,14 @@
+[Unit]
+Description=Binance P2P 24/7 Scraper
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=hira2
+WorkingDirectory=/home/hira2/scripts/python/p2p
+ExecStart=/usr/bin/python3 /home/hira2/scripts/python/p2p/scraper_24_7.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
